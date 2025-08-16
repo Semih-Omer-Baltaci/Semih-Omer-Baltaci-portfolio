@@ -165,7 +165,7 @@ Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 ## 📞 İletişim
 
 **Semih Ömer Baltacı**
-- 📧 Email: semih.baltaci@email.com
+- 📧 Email: semihomerbaltaci@gmail.com
 - 💼 LinkedIn: [linkedin.com/in/semih-omer-baltaci](https://linkedin.com/in/semih-omer-baltaci)
 - 🐙 GitHub: [github.com/semih-omer-baltaci](https://github.com/semih-omer-baltaci)
 
